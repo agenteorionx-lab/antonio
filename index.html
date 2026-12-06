@@ -38,7 +38,7 @@
         href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Montserrat:wght@600;700;800&family=Open+Sans:wght@400;500;600;700&display=swap"
         rel="stylesheet">
 
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css?v=20261206">
 
     <!-- Dados Estruturados (Schema.org JSON-LD para SEO / E-E-A-T) -->
     <script type="application/ld+json">
@@ -80,8 +80,8 @@
             <nav class="main-nav" aria-label="Navegação principal">
                 <ul class="nav-links">
                     <li><a href="#hero">Início</a></li>
-                    <li><a href="#diferencial">Pilares</a></li>
                     <li><a href="#atuacao">Atuação</a></li>
+                    <li><a href="#diferencial">Pilares</a></li>
                     <li><a href="#sobre">Sobre</a></li>
                     <li><a href="#faq">FAQ</a></li>
                 </ul>
@@ -106,8 +106,8 @@
             <div class="container mobile-drawer-inner">
                 <ul class="mobile-nav-links">
                     <li><a href="#hero">Início</a></li>
-                    <li><a href="#diferencial">Pilares</a></li>
                     <li><a href="#atuacao">Atuação</a></li>
+                    <li><a href="#diferencial">Pilares</a></li>
                     <li><a href="#sobre">Sobre</a></li>
                     <li><a href="#faq">FAQ</a></li>
                 </ul>
@@ -118,7 +118,7 @@
     </header>
 
     <main id="conteudo-principal">
-        <!-- 1. Hero Slider Institucional (3 Slides Temáticos) -->
+                <!-- 1. Hero Slider Institucional (3 Slides Temáticos) -->
         <section id="hero" class="hero-slider" aria-roledescription="carousel" aria-label="Destaques da consultoria">
             <div class="hero-slides">
                 <!-- Slide 1 -->
@@ -365,97 +365,231 @@
             </div>
         </section>
 
-        <!-- 4. Pilares de Autoridade (O Diferencial Híbrido) -->
-        <section id="diferencial" class="section section-teal-tint">
+        <!-- 8B. Seção Independente: Comparativo Interativo (Arraste para Comparar) -->
+        <section id="transformacao" class="section section-blue transformation-section">
             <div class="container">
-                <div class="section-header section-header-center reveal">
-                    <h2>Pilares de Autoridade</h2>
+                <div class="section-header section-header-center section-header-on-dark reveal">
+                    <h2>O que muda quando a gestão clínica e a financeira operam em sintonia</h2>
                     <p class="section-subtitle">
-                        Uma combinação rara de vivência prática na linha de frente com domínio técnico-financeiro e
-                        capacidade docente para transformar equipes.
+                        Arraste a linha central para comparar uma operação fragmentada com o modelo estruturado de
+                        governança clínico-financeira.
                     </p>
                 </div>
 
-                <div class="pillars-grid">
-                    <article class="pillar-card reveal">
-                        <div class="pillar-media">
-                            <img src="imagens/pilar-contabil.webp"
-                                alt="Mesa executiva com gráficos financeiros e caderno de gestão hospitalar"
-                                loading="lazy" width="800" height="540">
-                            <span class="pillar-badge">
-                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                    <path d="M3 3v18h18" />
-                                    <path d="m19 9-5 5-4-4-3 3" />
-                                </svg>
-                                01
-                            </span>
-                        </div>
-                        <div class="pillar-body">
-                            <h3>Eficiência Contábil na Saúde</h3>
-                            <p>Leitura precisa de custos por centro de resultado, estruturação de DRE gerencial e plano prático para recuperar a margem operacional.</p>
-                        </div>
-                    </article>
+                <!-- Painel Interativo Antes x Depois -->
+                <div class="compare-board reveal" id="compare-board" style="--split: 50%;">
+                    <div class="compare-stage">
+                        <!-- CAMADA DE FUNDO: CENÁRIO ESTRUTURADO (Revelada ao arrastar para a esquerda) -->
+                        <div class="compare-layer compare-after" aria-label="Cenário Estruturado com gestão integrada">
+                            <div class="compare-layer-header">
+                                <span class="compare-status status-after">
+                                    <span class="status-dot" aria-hidden="true"></span>
+                                    Cenário Estruturado • Com Gestão Integrada
+                                </span>
+                                <span class="compare-summary-tag tag-after">Governança &amp; Previsibilidade</span>
+                            </div>
 
-                    <article class="pillar-card reveal">
-                        <div class="pillar-media">
-                            <img src="imagens/pilar-licitacoes.webp"
-                                alt="Sala executiva preparada para análise de editais e contratos hospitalares"
-                                loading="lazy" width="800" height="540">
-                            <span class="pillar-badge">
-                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
-                                    <path d="M14 2v6h6" />
-                                    <path d="m9 15 2 2 4-4" />
-                                </svg>
-                                02
-                            </span>
-                        </div>
-                        <div class="pillar-body">
-                            <h3>Estratégia em Licitações</h3>
-                            <p>Inteligência técnica, precificação segura e governança contratual para vencer editais e gerir contratos com rentabilidade.</p>
-                        </div>
-                    </article>
+                            <div class="compare-columns">
+                                <div class="compare-col">
+                                    <span class="compare-col-index">01 • Ciclo de Receita</span>
+                                    <h3>Faturamento &amp; Glosas</h3>
+                                    <ul class="compare-points">
+                                        <li>Protocolos alinhados entre enfermagem, auditoria e faturamento.</li>
+                                        <li>Redução consistente de glosas e controle rigoroso de OPME.</li>
+                                    </ul>
+                                    <div class="compare-meter">
+                                        <div class="meter-head">
+                                            <span>Controle de Receita</span>
+                                            <strong>Alto</strong>
+                                        </div>
+                                        <div class="meter-track"><span class="meter-fill fill-after" style="width: 94%;"></span></div>
+                                    </div>
+                                </div>
 
-                    <article class="pillar-card reveal">
-                        <div class="pillar-media">
-                            <img src="imagens/pilar-clinica.webp"
-                                alt="Estetoscópio e tablet em posto assistencial moderno integrando cuidado e gestão"
-                                loading="lazy" width="800" height="540">
-                            <span class="pillar-badge">
-                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                    <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
-                                </svg>
-                                03
-                            </span>
-                        </div>
-                        <div class="pillar-body">
-                            <h3>Visão Clínica na Gestão</h3>
-                            <p>A perspectiva real da enfermagem aplicada à decisão administrativa, garantindo eficiência sem sacrificar a segurança do paciente.</p>
-                        </div>
-                    </article>
+                                <div class="compare-col">
+                                    <span class="compare-col-index">02 • Sustentabilidade</span>
+                                    <h3>Finanças &amp; Margem</h3>
+                                    <ul class="compare-points">
+                                        <li>DRE gerencial confiável e custos acompanhados por setor.</li>
+                                        <li>Orçamento previsível, contratos rentáveis e caixa protegido.</li>
+                                    </ul>
+                                    <div class="compare-meter">
+                                        <div class="meter-head">
+                                            <span>Previsibilidade de Caixa</span>
+                                            <strong>Estruturada</strong>
+                                        </div>
+                                        <div class="meter-track"><span class="meter-fill fill-after" style="width: 96%;"></span></div>
+                                    </div>
+                                </div>
 
-                    <article class="pillar-card reveal">
-                        <div class="pillar-media">
-                            <img src="imagens/pilar-treinamento.webp"
-                                alt="Workshop e treinamento executivo para lideranças em saúde"
-                                loading="lazy" width="800" height="540">
-                            <span class="pillar-badge">
-                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                    <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
-                                    <path d="M6 12v5c3 3 9 3 12 0v-5" />
+                                <div class="compare-col">
+                                    <span class="compare-col-index">03 • Governança</span>
+                                    <h3>Liderança &amp; Equipes</h3>
+                                    <ul class="compare-points">
+                                        <li>Coordenadores capacitados com visão executiva e metas claras.</li>
+                                        <li>Rituais de gestão mantendo a excelência no cuidado humano.</li>
+                                    </ul>
+                                    <div class="compare-meter">
+                                        <div class="meter-head">
+                                            <span>Alinhamento de Equipes</span>
+                                            <strong>Integrado</strong>
+                                        </div>
+                                        <div class="meter-track"><span class="meter-fill fill-after" style="width: 92%;"></span></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- CAMADA DA FRENTE: CENÁRIO COMUM (Recortada dinamicamente pela linha central) -->
+                        <div class="compare-layer compare-before" aria-label="Cenário Comum sem gestão integrada">
+                            <div class="compare-layer-header">
+                                <span class="compare-status status-before">
+                                    <span class="status-dot" aria-hidden="true"></span>
+                                    Cenário Comum • Operação Fragmentada
+                                </span>
+                                <span class="compare-summary-tag tag-before">Margem Pressionada</span>
+                            </div>
+
+                            <div class="compare-columns">
+                                <div class="compare-col">
+                                    <span class="compare-col-index">01 • Ciclo de Receita</span>
+                                    <h3>Faturamento &amp; Glosas</h3>
+                                    <ul class="compare-points">
+                                        <li>Retrabalho constante no faturamento e falhas no prontuário.</li>
+                                        <li>Perdas silenciosas em glosas evitáveis e controle frágil de OPME.</li>
+                                    </ul>
+                                    <div class="compare-meter">
+                                        <div class="meter-head">
+                                            <span>Controle de Receita</span>
+                                            <strong>Vulnerável</strong>
+                                        </div>
+                                        <div class="meter-track"><span class="meter-fill fill-before" style="width: 32%;"></span></div>
+                                    </div>
+                                </div>
+
+                                <div class="compare-col">
+                                    <span class="compare-col-index">02 • Sustentabilidade</span>
+                                    <h3>Finanças &amp; Margem</h3>
+                                    <ul class="compare-points">
+                                        <li>Decisões no escuro, sem visão real do custo por setor ou contrato.</li>
+                                        <li>Fluxo de caixa apertado mesmo com alto volume de atendimentos.</li>
+                                    </ul>
+                                    <div class="compare-meter">
+                                        <div class="meter-head">
+                                            <span>Previsibilidade de Caixa</span>
+                                            <strong>Baixa</strong>
+                                        </div>
+                                        <div class="meter-track"><span class="meter-fill fill-before" style="width: 28%;"></span></div>
+                                    </div>
+                                </div>
+
+                                <div class="compare-col">
+                                    <span class="compare-col-index">03 • Governança</span>
+                                    <h3>Liderança &amp; Equipes</h3>
+                                    <ul class="compare-points">
+                                        <li>Coordenadores sobrecarregados apagando incêndios operacionais.</li>
+                                        <li>Desconexão entre metas da diretoria e a rotina assistencial.</li>
+                                    </ul>
+                                    <div class="compare-meter">
+                                        <div class="meter-head">
+                                            <span>Alinhamento de Equipes</span>
+                                            <strong>Fragmentado</strong>
+                                        </div>
+                                        <div class="meter-track"><span class="meter-fill fill-before" style="width: 35%;"></span></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Linha Divisória Central + Alça Arrastável -->
+                        <div class="compare-divider" id="compare-divider" aria-hidden="true">
+                            <div class="compare-handle">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                                    stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="m9 18-6-6 6-6" />
+                                    <path d="m15 6 6 6-6 6" />
                                 </svg>
-                                04
-                            </span>
+                            </div>
                         </div>
-                        <div class="pillar-body">
-                            <h3>Treinamento Executivo</h3>
-                            <p>Palestras, aulas e mentorias voltadas à formação de coordenadores e lideranças prontas para sustentar os ganhos no dia a dia.</p>
+
+                        <!-- Input Range Acessível Sobreposto para Arraste Fluido (Mouse, Touch e Teclado) -->
+                        <input type="range" id="compare-range" class="compare-range" min="0" max="100" value="50"
+                            aria-label="Arraste para comparar Cenário Comum e Cenário Estruturado">
+                    </div>
+
+                    <div class="compare-hint">
+                        <span>← Arraste para a esquerda para ver o <strong>Cenário Estruturado</strong></span>
+                        <span>Arraste para a direita para ver o <strong>Cenário Comum</strong> →</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. Quem Atendemos & Frentes de Impacto -->
+        <!-- NOTA: Quando possuir logos autorizados e depoimentos nominais, basta inseri-los abaixo -->
+        <section id="publico" class="section section-white">
+            <div class="container">
+                <div class="section-header section-header-center reveal">
+                    <h2>Para Quem É Este Trabalho</h2>
+                    <p class="section-subtitle">
+                        Soluções direcionadas a diferentes perfis do ecossistema de saúde que buscam governança,
+                        previsibilidade e alta performance.
+                    </p>
+                </div>
+
+                <div class="audience-grid">
+                    <div class="audience-card reveal">
+                        <div class="audience-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 6v4" />
+                                <path d="M14 14h-4" />
+                                <path d="M14 18h-4" />
+                                <path d="M14 8h-4" />
+                                <path d="M18 12h2a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-9a2 2 0 0 1 2-2h2" />
+                                <path d="M18 22V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v18" />
+                            </svg>
                         </div>
-                    </article>
+                        <h3>Hospitais Privados e Filantrópicos</h3>
+                        <p>Reestruturação financeira, redução de glosas, auditoria de contas e alinhamento de lideranças.</p>
+                    </div>
+
+                    <div class="audience-card reveal">
+                        <div class="audience-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M4.8 2.3A.3.3 0 1 0 5 2H4a2 2 0 0 0-2 2v5a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6V4a2 2 0 0 0-2-2h-1a.2.2 0 1 0 .3.3" />
+                                <path d="M8 15v1a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6v-4" />
+                                <circle cx="20" cy="10" r="2" />
+                            </svg>
+                        </div>
+                        <h3>Clínicas e Policlínicas</h3>
+                        <p>Organização de DRE, fluxo de caixa, faturamento de convênios e profissionalização da gestão.</p>
+                    </div>
+
+                    <div class="audience-card reveal">
+                        <div class="audience-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                                <path d="m9 12 2 2 4-4" />
+                            </svg>
+                        </div>
+                        <h3>Gestão Pública e Licitantes</h3>
+                        <p>Inteligência técnica em editais, precificação segura, compliance e governança de contratos.</p>
+                    </div>
+
+                    <div class="audience-card reveal">
+                        <div class="audience-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
+                                <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
+                            </svg>
+                        </div>
+                        <h3>Instituições de Ensino e Eventos</h3>
+                        <p>Aulas em pós-graduação, palestras magnas e workshops práticos sobre gestão e liderança em saúde.</p>
+                    </div>
                 </div>
             </div>
         </section>
@@ -641,8 +775,103 @@
             </div>
         </section>
 
+        <!-- 4. Pilares de Autoridade (O Diferencial Híbrido) -->
+        <section id="diferencial" class="section section-teal-tint">
+            <div class="container">
+                <div class="section-header section-header-center reveal">
+                    <h2>Pilares de Autoridade</h2>
+                    <p class="section-subtitle">
+                        Uma combinação rara de vivência prática na linha de frente com domínio técnico-financeiro e
+                        capacidade docente para transformar equipes.
+                    </p>
+                </div>
+
+                <div class="pillars-grid">
+                    <article class="pillar-card reveal">
+                        <div class="pillar-media">
+                            <img src="imagens/pilar-contabil.webp"
+                                alt="Mesa executiva com gráficos financeiros e caderno de gestão hospitalar"
+                                loading="lazy" width="800" height="540">
+                            <span class="pillar-badge">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M3 3v18h18" />
+                                    <path d="m19 9-5 5-4-4-3 3" />
+                                </svg>
+                                01
+                            </span>
+                        </div>
+                        <div class="pillar-body">
+                            <h3>Eficiência Contábil na Saúde</h3>
+                            <p>Leitura precisa de custos por centro de resultado, estruturação de DRE gerencial e plano prático para recuperar a margem operacional.</p>
+                        </div>
+                    </article>
+
+                    <article class="pillar-card reveal">
+                        <div class="pillar-media">
+                            <img src="imagens/pilar-licitacoes.webp"
+                                alt="Sala executiva preparada para análise de editais e contratos hospitalares"
+                                loading="lazy" width="800" height="540">
+                            <span class="pillar-badge">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                                    <path d="M14 2v6h6" />
+                                    <path d="m9 15 2 2 4-4" />
+                                </svg>
+                                02
+                            </span>
+                        </div>
+                        <div class="pillar-body">
+                            <h3>Estratégia em Licitações</h3>
+                            <p>Inteligência técnica, precificação segura e governança contratual para vencer editais e gerir contratos com rentabilidade.</p>
+                        </div>
+                    </article>
+
+                    <article class="pillar-card reveal">
+                        <div class="pillar-media">
+                            <img src="imagens/pilar-clinica.webp"
+                                alt="Estetoscópio e tablet em posto assistencial moderno integrando cuidado e gestão"
+                                loading="lazy" width="800" height="540">
+                            <span class="pillar-badge">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+                                </svg>
+                                03
+                            </span>
+                        </div>
+                        <div class="pillar-body">
+                            <h3>Visão Clínica na Gestão</h3>
+                            <p>A perspectiva real da enfermagem aplicada à decisão administrativa, garantindo eficiência sem sacrificar a segurança do paciente.</p>
+                        </div>
+                    </article>
+
+                    <article class="pillar-card reveal">
+                        <div class="pillar-media">
+                            <img src="imagens/pilar-treinamento.webp"
+                                alt="Workshop e treinamento executivo para lideranças em saúde"
+                                loading="lazy" width="800" height="540">
+                            <span class="pillar-badge">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                                    <path d="M6 12v5c3 3 9 3 12 0v-5" />
+                                </svg>
+                                04
+                            </span>
+                        </div>
+                        <div class="pillar-body">
+                            <h3>Treinamento Executivo</h3>
+                            <p>Palestras, aulas e mentorias voltadas à formação de coordenadores e lideranças prontas para sustentar os ganhos no dia a dia.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
         <!-- 7. Biografia da Autoridade Híbrida (Com Foto Real Otimizada) -->
-        <section id="sobre" class="section section-teal-tint">
+        <section id="sobre" class="section section-white">
             <div class="container">
                 <div class="bio-grid">
                     <div class="bio-media reveal">
@@ -677,235 +906,6 @@
                             <div class="bio-signature">Antonio P. Silva</div>
                             <span class="bio-signature-role">Gestor Hospitalar • Enfermeiro • Professor</span>
                         </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- 8. Quem Atendemos & Frentes de Impacto -->
-        <!-- NOTA: Quando possuir logos autorizados e depoimentos nominais, basta inseri-los abaixo -->
-        <section id="publico" class="section section-white">
-            <div class="container">
-                <div class="section-header section-header-center reveal">
-                    <h2>Para Quem É Este Trabalho</h2>
-                    <p class="section-subtitle">
-                        Soluções direcionadas a diferentes perfis do ecossistema de saúde que buscam governança,
-                        previsibilidade e alta performance.
-                    </p>
-                </div>
-
-                <div class="audience-grid">
-                    <div class="audience-card reveal">
-                        <div class="audience-icon" aria-hidden="true">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
-                                stroke-linecap="round" stroke-linejoin="round">
-                                <path d="M12 6v4" />
-                                <path d="M14 14h-4" />
-                                <path d="M14 18h-4" />
-                                <path d="M14 8h-4" />
-                                <path d="M18 12h2a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-9a2 2 0 0 1 2-2h2" />
-                                <path d="M18 22V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v18" />
-                            </svg>
-                        </div>
-                        <h3>Hospitais Privados e Filantrópicos</h3>
-                        <p>Reestruturação financeira, redução de glosas, auditoria de contas e alinhamento de lideranças.</p>
-                    </div>
-
-                    <div class="audience-card reveal">
-                        <div class="audience-icon" aria-hidden="true">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
-                                stroke-linecap="round" stroke-linejoin="round">
-                                <path d="M4.8 2.3A.3.3 0 1 0 5 2H4a2 2 0 0 0-2 2v5a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6V4a2 2 0 0 0-2-2h-1a.2.2 0 1 0 .3.3" />
-                                <path d="M8 15v1a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6v-4" />
-                                <circle cx="20" cy="10" r="2" />
-                            </svg>
-                        </div>
-                        <h3>Clínicas e Policlínicas</h3>
-                        <p>Organização de DRE, fluxo de caixa, faturamento de convênios e profissionalização da gestão.</p>
-                    </div>
-
-                    <div class="audience-card reveal">
-                        <div class="audience-icon" aria-hidden="true">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
-                                stroke-linecap="round" stroke-linejoin="round">
-                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
-                                <path d="m9 12 2 2 4-4" />
-                            </svg>
-                        </div>
-                        <h3>Gestão Pública e Licitantes</h3>
-                        <p>Inteligência técnica em editais, precificação segura, compliance e governança de contratos.</p>
-                    </div>
-
-                    <div class="audience-card reveal">
-                        <div class="audience-icon" aria-hidden="true">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
-                                stroke-linecap="round" stroke-linejoin="round">
-                                <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
-                                <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
-                            </svg>
-                        </div>
-                        <h3>Instituições de Ensino e Eventos</h3>
-                        <p>Aulas em pós-graduação, palestras magnas e workshops práticos sobre gestão e liderança em saúde.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- 8B. Seção Independente: Comparativo Interativo (Arraste para Comparar) -->
-        <section id="transformacao" class="section section-blue transformation-section">
-            <div class="container">
-                <div class="section-header section-header-center section-header-on-dark reveal">
-                    <h2>O que muda quando a gestão clínica e a financeira operam em sintonia</h2>
-                    <p class="section-subtitle">
-                        Arraste a linha central para comparar uma operação fragmentada com o modelo estruturado de
-                        governança clínico-financeira.
-                    </p>
-                </div>
-
-                <!-- Painel Interativo Antes x Depois -->
-                <div class="compare-board reveal" id="compare-board" style="--split: 50%;">
-                    <div class="compare-stage">
-                        <!-- CAMADA DE FUNDO: CENÁRIO ESTRUTURADO (Revelada ao arrastar para a esquerda) -->
-                        <div class="compare-layer compare-after" aria-label="Cenário Estruturado com gestão integrada">
-                            <div class="compare-layer-header">
-                                <span class="compare-status status-after">
-                                    <span class="status-dot" aria-hidden="true"></span>
-                                    Cenário Estruturado • Com Gestão Integrada
-                                </span>
-                                <span class="compare-summary-tag tag-after">Governança &amp; Previsibilidade</span>
-                            </div>
-
-                            <div class="compare-columns">
-                                <div class="compare-col">
-                                    <span class="compare-col-index">01 • Ciclo de Receita</span>
-                                    <h3>Faturamento &amp; Glosas</h3>
-                                    <ul class="compare-points">
-                                        <li>Protocolos alinhados entre enfermagem, auditoria e faturamento.</li>
-                                        <li>Redução consistente de glosas e controle rigoroso de OPME.</li>
-                                    </ul>
-                                    <div class="compare-meter">
-                                        <div class="meter-head">
-                                            <span>Controle de Receita</span>
-                                            <strong>Alto</strong>
-                                        </div>
-                                        <div class="meter-track"><span class="meter-fill fill-after" style="width: 94%;"></span></div>
-                                    </div>
-                                </div>
-
-                                <div class="compare-col">
-                                    <span class="compare-col-index">02 • Sustentabilidade</span>
-                                    <h3>Finanças &amp; Margem</h3>
-                                    <ul class="compare-points">
-                                        <li>DRE gerencial confiável e custos acompanhados por setor.</li>
-                                        <li>Orçamento previsível, contratos rentáveis e caixa protegido.</li>
-                                    </ul>
-                                    <div class="compare-meter">
-                                        <div class="meter-head">
-                                            <span>Previsibilidade de Caixa</span>
-                                            <strong>Estruturada</strong>
-                                        </div>
-                                        <div class="meter-track"><span class="meter-fill fill-after" style="width: 96%;"></span></div>
-                                    </div>
-                                </div>
-
-                                <div class="compare-col">
-                                    <span class="compare-col-index">03 • Governança</span>
-                                    <h3>Liderança &amp; Equipes</h3>
-                                    <ul class="compare-points">
-                                        <li>Coordenadores capacitados com visão executiva e metas claras.</li>
-                                        <li>Rituais de gestão mantendo a excelência no cuidado humano.</li>
-                                    </ul>
-                                    <div class="compare-meter">
-                                        <div class="meter-head">
-                                            <span>Alinhamento de Equipes</span>
-                                            <strong>Integrado</strong>
-                                        </div>
-                                        <div class="meter-track"><span class="meter-fill fill-after" style="width: 92%;"></span></div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- CAMADA DA FRENTE: CENÁRIO COMUM (Recortada dinamicamente pela linha central) -->
-                        <div class="compare-layer compare-before" aria-label="Cenário Comum sem gestão integrada">
-                            <div class="compare-layer-header">
-                                <span class="compare-status status-before">
-                                    <span class="status-dot" aria-hidden="true"></span>
-                                    Cenário Comum • Operação Fragmentada
-                                </span>
-                                <span class="compare-summary-tag tag-before">Margem Pressionada</span>
-                            </div>
-
-                            <div class="compare-columns">
-                                <div class="compare-col">
-                                    <span class="compare-col-index">01 • Ciclo de Receita</span>
-                                    <h3>Faturamento &amp; Glosas</h3>
-                                    <ul class="compare-points">
-                                        <li>Retrabalho constante no faturamento e falhas no prontuário.</li>
-                                        <li>Perdas silenciosas em glosas evitáveis e controle frágil de OPME.</li>
-                                    </ul>
-                                    <div class="compare-meter">
-                                        <div class="meter-head">
-                                            <span>Controle de Receita</span>
-                                            <strong>Vulnerável</strong>
-                                        </div>
-                                        <div class="meter-track"><span class="meter-fill fill-before" style="width: 32%;"></span></div>
-                                    </div>
-                                </div>
-
-                                <div class="compare-col">
-                                    <span class="compare-col-index">02 • Sustentabilidade</span>
-                                    <h3>Finanças &amp; Margem</h3>
-                                    <ul class="compare-points">
-                                        <li>Decisões no escuro, sem visão real do custo por setor ou contrato.</li>
-                                        <li>Fluxo de caixa apertado mesmo com alto volume de atendimentos.</li>
-                                    </ul>
-                                    <div class="compare-meter">
-                                        <div class="meter-head">
-                                            <span>Previsibilidade de Caixa</span>
-                                            <strong>Baixa</strong>
-                                        </div>
-                                        <div class="meter-track"><span class="meter-fill fill-before" style="width: 28%;"></span></div>
-                                    </div>
-                                </div>
-
-                                <div class="compare-col">
-                                    <span class="compare-col-index">03 • Governança</span>
-                                    <h3>Liderança &amp; Equipes</h3>
-                                    <ul class="compare-points">
-                                        <li>Coordenadores sobrecarregados apagando incêndios operacionais.</li>
-                                        <li>Desconexão entre metas da diretoria e a rotina assistencial.</li>
-                                    </ul>
-                                    <div class="compare-meter">
-                                        <div class="meter-head">
-                                            <span>Alinhamento de Equipes</span>
-                                            <strong>Fragmentado</strong>
-                                        </div>
-                                        <div class="meter-track"><span class="meter-fill fill-before" style="width: 35%;"></span></div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Linha Divisória Central + Alça Arrastável -->
-                        <div class="compare-divider" id="compare-divider" aria-hidden="true">
-                            <div class="compare-handle">
-                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
-                                    stroke-linecap="round" stroke-linejoin="round">
-                                    <path d="m9 18-6-6 6-6" />
-                                    <path d="m15 6 6 6-6 6" />
-                                </svg>
-                            </div>
-                        </div>
-
-                        <!-- Input Range Acessível Sobreposto para Arraste Fluido (Mouse, Touch e Teclado) -->
-                        <input type="range" id="compare-range" class="compare-range" min="0" max="100" value="50"
-                            aria-label="Arraste para comparar Cenário Comum e Cenário Estruturado">
-                    </div>
-
-                    <div class="compare-hint">
-                        <span>← Arraste para a esquerda para ver o <strong>Cenário Estruturado</strong></span>
-                        <span>Arraste para a direita para ver o <strong>Cenário Comum</strong> →</span>
                     </div>
                 </div>
             </div>
@@ -1146,7 +1146,7 @@
         </svg>
     </a>
 
-    <script src="script.js" defer></script>
+    <script src="script.js?v=20261206" defer></script>
 </body>
 
 </html>

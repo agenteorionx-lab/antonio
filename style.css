@@ -110,6 +110,7 @@ html {
     scroll-behavior: smooth;
     scroll-padding-top: calc(var(--header-height) + 16px);
     background-color: var(--bg-blue-deep);
+    overflow-x: clip;
     -webkit-text-size-adjust: 100%;
 }
 
@@ -589,6 +590,7 @@ h4 {
     height: calc(100vh - var(--header-height) - 3px);
     height: calc(100dvh - var(--header-height) - 3px);
     min-height: 540px;
+    max-height: 900px;
 }
 
 .hero-slide {
