@@ -2,7 +2,7 @@
     'use strict';
 
     // CONFIGURAÇÃO CENTRAL: Substitua pelo WhatsApp oficial do Antonio (DDI + DDD + Número)
-    const WHATSAPP_NUMBER = '5500000000000';
+    const WHATSAPP_NUMBER = '553898013122';
 
     document.documentElement.classList.add('js-enabled');
 
