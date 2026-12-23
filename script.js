@@ -248,5 +248,24 @@
 
             setSplit(50);
         }
+
+        // ------------------------------------------------------------------
+        // 6. Rastreamento de clique no crédito OrionX (GA4 / Clarity)
+        // ------------------------------------------------------------------
+        const orionxLink = document.getElementById('link-orionx');
+        if (orionxLink) {
+            orionxLink.addEventListener('click', () => {
+                if (typeof window.gtag === 'function') {
+                    window.gtag('event', 'click_orionx', {
+                        event_category: 'outbound',
+                        event_label: 'footer_orionx',
+                        link_url: orionxLink.href
+                    });
+                }
+                if (typeof window.clarity === 'function') {
+                    window.clarity('event', 'click_orionx');
+                }
+            });
+        }
     });
 })();
